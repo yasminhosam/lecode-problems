@@ -166,6 +166,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yasminhosam/leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/yasminhosam/leetcode-problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/yasminhosam/leetcode-problems/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/yasminhosam/leetcode-problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
@@ -221,4 +222,8 @@
 | [1004-max-consecutive-ones-iii](https://github.com/yasminhosam/leetcode-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yasminhosam/leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yasminhosam/leetcode-problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/yasminhosam/leetcode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
